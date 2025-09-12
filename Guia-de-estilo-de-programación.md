@@ -5,7 +5,7 @@ Con Pint, aseguramos que todo el equipo escriba código con el mismo estilo, evi
 
 ---
 
-## 🔧 Instalación
+## 🔧 Instalación (en caso de ser necesaria)
 
 Ejecuta en el proyecto Laravel:
 
@@ -15,7 +15,7 @@ composer require laravel/pint --dev
 
 Esto instalará Pint como dependencia de desarrollo.
 
-▶️ Uso Básico
+## ▶️ Uso Básico
 
 Para analizar y corregir el estilo del código:
 
@@ -31,7 +31,7 @@ Si deseas ver qué cambios haría sin aplicarlos, ejecuta:
 ./vendor/bin/pint --test
 ```
 
-🚦 Buenas Prácticas que usaremos
+## 🚦 Buenas Prácticas que usaremos
 
 1. Ejecutar Pint antes de cada commit para asegurar un estilo uniforme.
 
@@ -44,7 +44,7 @@ Si deseas ver qué cambios haría sin aplicarlos, ejecuta:
 ./vendor/bin/pint --test
 ```
 
-✅ Ejemplo de correcciones automáticas
+## ✅ Ejemplo de correcciones automáticas
 
 Antes:
 
