@@ -48,5 +48,28 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 
 ---
 
+# 📝 Estándares de Nombramiento
+
+A continuación se definen las convenciones de nombres que deben seguirse en el proyecto para mantener la coherencia y legibilidad del código.
+
+| Elemento                | Convención                                   | Ejemplo correcto            | Ejemplo incorrecto      |
+|--------------------------|-----------------------------------------------|-----------------------------|-------------------------|
+| **Clases (Models, Controllers, etc.)** | `PascalCase` (Singular)                | `User`, `ProductController` | `users`, `productcontroller` |
+| **Métodos**              | `camelCase`                                 | `getUserOrders()`, `storeProduct()` | `Getuserorders()`, `store_product()` |
+| **Variables**            | `camelCase`                                 | `$userName`, `$orderList`   | `$User_name`, `$Orderlist` |
+| **Migraciones**          | snake_case + acción + entidad (plural)      | `create_users_table`, `add_status_to_orders_table` | `UsersTable`, `AddStatusOrders` |
+| **Rutas (names)**        | snake_case (plural y acción descriptiva)    | `users.index`, `orders.show` | `userIndex`, `OrderShow` |
+| **Vistas (Blade)**       | snake_case y en carpetas por módulo         | `users/index.blade.php`     | `UsersIndex.blade.php`, `userIndex.blade.php` |
+| **Carpetas**             | snake_case                                  | `users`, `orders`           | `Users`, `OrdersList` |
+| **Relaciones Eloquent**  | nombre en singular y `camelCase`            | `user()`, `orderItems()`    | `User()`, `order_items()` |
+| **Constantes**           | `UPPER_SNAKE_CASE`                          | `MAX_ATTEMPTS`, `API_KEY`   | `MaxAttempts`, `apiKey` |
+
+---
+
+📌 **Notas adicionales:**
+- Siempre usar **inglés** para nombres de clases, métodos, variables y vistas.  
+- Los nombres deben ser **descriptivos y claros**, evitando abreviaturas innecesarias.  
+- Seguir estas convenciones facilita la colaboración y la mantenibilidad del código.
+
 📢 **Nota importante:**  
 Estas reglas son obligatorias para garantizar la calidad, legibilidad y mantenibilidad del proyecto.
