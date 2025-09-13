@@ -1,6 +1,6 @@
 ## Logo equipo
 
-<img width="824" height="924" alt="image" src="https://github.com/user-attachments/assets/bacc5bb1-e3b6-42d2-8884-53694a8cdce2" />
+<img width="624" height="924" alt="image" src="https://github.com/user-attachments/assets/bacc5bb1-e3b6-42d2-8884-53694a8cdce2" />
 
 ## Modelo verbal definitivo
 
