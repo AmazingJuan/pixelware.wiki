@@ -4,8 +4,7 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 ---
 
 ## 📌 Reglas para Controladores
-- ❌ Nunca usar `echo` dentro de un controlador.  
-- ✅ Todo retorno debe ser mediante `return response(...)` o `return view(...)`.  
+- ❌ Nunca usar `echo` dentro de un controlador.
 - ✅ Mantener los controladores "limpios", sin validaciones o reglas de negocio en lo menos posible.
 - ✅ Usar nombres significativos y en inglés (ejemplo: `UserController`, `OrderController`).
 - ✅ SIEMPRE incluir tipado de retorno y de parámetros.
