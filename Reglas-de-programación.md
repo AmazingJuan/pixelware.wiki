@@ -70,7 +70,7 @@ A continuación se definen las convenciones de nombres que deben seguirse en el 
 
 # 📝 Estándar para Commits
 
-Todos los commits en este proyecto deben ser claros, consistentes y seguir una convención uniforme.  
+Todos los commits en este proyecto deben ser claros, consistentes y seguir una convención uniforme. Además, deben de estar en **INGLÉS**.  
 Esto facilita la lectura del historial y las revisiones de código.  
 
 ## 📌 Convención de Mensajes de Commit
@@ -87,32 +87,32 @@ Se utilizará el formato:
 
 | Tipo        | Uso                                                                 | Ejemplo                                                  |
 |-------------|---------------------------------------------------------------------|----------------------------------------------------------|
-| `feat`      | Nueva funcionalidad                                                 | `feat(auth): agregar login con Google`                   |
-| `fix`       | Corrección de errores                                               | `fix(users): corregir error en validación de email`      |
-| `docs`      | Cambios en documentación                                            | `docs(readme): actualizar instrucciones de instalación`  |
-| `style`     | Cambios de formato (espacios, comas, Pint, etc.) sin afectar lógica | `style: aplicar pint a controladores`                    |
-| `refactor`  | Refactorización de código sin cambiar funcionalidad                 | `refactor(models): optimizar consulta en User`           |
-| `test`      | Agregar o modificar pruebas                                         | `test(orders): añadir pruebas unitarias para checkout`   |
-| `chore`     | Cambios en tareas de build, dependencias, config, etc.              | `chore(deps): actualizar versión de Laravel`             |
-| `perf`      | Mejoras de rendimiento                                              | `perf(api): reducir tiempo de respuesta en endpoint`     |
+| `feat`      | Nueva funcionalidad                                                 | `feat(auth): add google login`                   |
+| `fix`       | Corrección de errores                                               | `fix(users): fix email validation error`      |
+| `docs`      | Cambios en documentación                                            | `docs(readme): update installation instructions`  |
+| `style`     | Cambios de formato (espacios, comas, Pint, etc.) sin afectar lógica | `style: apply pint to controllers`                    |
+| `refactor`  | Refactorización de código sin cambiar funcionalidad                 | `refactor(models): optimize query in User`           |
+| `test`      | Agregar o modificar pruebas                                         | `test(orders): add unit tests for checkout`   |
+| `chore`     | Cambios en tareas de build, dependencias, config, etc.              | `chore(deps): update laravel version`             |
+| `perf`      | Mejoras de rendimiento                                              | `perf(api): reduce response time in endpoint`     |
 
 ## 📌 Reglas Generales
 
 - ✅ La descripción debe escribirse en **presente y minúsculas**.  
-  - Correcto: `fix: corregir bug en login`  
-  - Incorrecto: `fixed bug en login` o `Fix: Se corrigió bug en login`  
+  - Correcto: `fix: fix login bug`  
+  - Incorrecto: `fixed login bug` o `Fix: bug was fixed in login`  
 
 - ✅ Si el commit resuelve un *issue*, referenciarlo con `#<número>`.  
-  - Ejemplo: `feat(orders): añadir exportación a PDF (#23)`  
+  - Ejemplo: `feat(orders): add PDF export (#23)`  
 
 - ✅ Mantener los mensajes **cortos (máx. 72 caracteres en el título)**.  
 - ✅ Se puede agregar una descripción extendida debajo, separada por una línea en blanco.  
-- ❌ No usar mensajes genéricos como `update`, `cambios`, `arreglos`.  
+- ❌ No usar mensajes genéricos como `update`, `changes`, `fixes`.  
 
 📢 **Ejemplo de commit bien escrito:**
 
-feat(users): agregar endpoint para recuperar contraseña
+feat(users): add endpoint for password recovery
 
-* Se creó controlador y ruta para reset password
-* Se agregaron validaciones en el modelo User
-* Se actualizaron pruebas unitarias
+* created controller and route for reset password
+* added validations in User model
+* updated unit tests
