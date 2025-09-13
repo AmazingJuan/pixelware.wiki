@@ -1,5 +1,7 @@
 ## Logo equipo
 
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/bacc5bb1-e3b6-42d2-8884-53694a8cdce2" />
+
 ## Modelo verbal definitivo
 
 El proyecto Pixelware consiste en el desarrollo de una aplicación web de comercio electrónico enfocada en la venta de productos tecnológicos. Su objetivo es ofrecer a los usuarios un espacio centralizado donde puedan encontrar una amplia variedad de artículos en un solo lugar, con herramientas que les permitan realizar búsquedas rápidas, aplicar filtros personalizados y acceder a los productos que satisfagan sus necesidades de manera eficiente.
