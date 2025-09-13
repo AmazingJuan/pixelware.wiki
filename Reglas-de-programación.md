@@ -118,8 +118,3 @@ feat(users): agregar endpoint para recuperar contraseña
 * Se creó controlador y ruta para reset password
 * Se agregaron validaciones en el modelo User
 * Se actualizaron pruebas unitarias
-
-📢 **Notas adicionales:**
-- Siempre usar **inglés** para nombres de clases, métodos, variables y vistas.
-- Los nombres deben ser **descriptivos y claros**, evitando abreviaturas innecesarias.  
-- Seguir estas convenciones facilita la colaboración y la mantenibilidad del código.
