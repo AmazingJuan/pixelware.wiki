@@ -1,7 +1,7 @@
 # 📚 Pixelware Wiki
 
-- [Entregable](https://github.com/AmazingJuan/pixelware/wiki/Entregable)
-- [Guía de estilo de programación](https://github.com/AmazingJuan/pixelware/wiki/Guia-de-estilo-de-programación)
-- [Reglas de programación](https://github.com/AmazingJuan/pixelware/wiki/Reglas-de-programación)
-- [Funcionalidades interesantes](https://github.com/AmazingJuan/pixelware/wiki/Funcionalidades-interesantes)
-- [Pantallazos](https://github.com/AmazingJuan/pixelware/wiki/Pantallazos)
+- 📦 [Entregable](https://github.com/AmazingJuan/pixelware/wiki/Entregable)
+- 🖋️ [Guía de estilo de programación](https://github.com/AmazingJuan/pixelware/wiki/Guia-de-estilo-de-programación)
+- 📐 [Reglas de programación](https://github.com/AmazingJuan/pixelware/wiki/Reglas-de-programación)
+- ✨ [Funcionalidades interesantes](https://github.com/AmazingJuan/pixelware/wiki/Funcionalidades-interesantes)
+- 🖼️ [Pantallazos](https://github.com/AmazingJuan/pixelware/wiki/Pantallazos)
