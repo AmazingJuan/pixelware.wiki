@@ -1,1 +1,52 @@
-a
+Este documento define las reglas esenciales de programación que deben cumplirse en el desarrollo del proyecto.  
+Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a esta documentación.
+
+---
+
+## 📌 Reglas para Controladores
+- ❌ Nunca usar `echo` dentro de un controlador.  
+- ✅ Todo retorno debe ser mediante `return response(...)` o `return view(...)`.  
+- ✅ Mantener los controladores delgados (*fat models, skinny controllers*).  
+- ✅ Validar siempre las solicitudes con *FormRequest* o `validate()`.  
+- ✅ Usar nombres significativos y en inglés (ejemplo: `UserController`, `OrderController`).  
+
+---
+
+## 📌 Reglas para Modelos
+- ✅ Cada tabla debe tener un modelo correspondiente.  
+- ✅ Definir siempre las relaciones (`hasOne`, `hasMany`, `belongsTo`, etc.).  
+- ✅ Usar *fillable* o *guarded* para evitar asignación masiva insegura.  
+- ✅ No incluir lógica de negocio en los modelos, solo reglas de datos y relaciones.  
+- ✅ Seguir la convención de nombres en singular (ejemplo: `User`, `Product`).  
+
+---
+
+## 📌 Reglas para Vistas
+- ✅ Todas las vistas deben estar en formato **Blade** (`.blade.php`).  
+- ✅ Cada vista debe extender del layout `layouts.app`.  
+- ❌ Nunca abrir y cerrar PHP (`<?php ?>`) dentro de las vistas, usar sintaxis Blade (`{{ }}`, `@foreach`, etc.).  
+- ✅ Evitar lógica compleja en las vistas; esta debe estar en el controlador o en componentes.  
+- ✅ Los archivos de vistas deben estar organizados en carpetas según su módulo (ejemplo: `users/index.blade.php`).  
+
+---
+
+## 📌 Reglas para Rutas
+- ✅ Toda ruta debe estar asociada a un **controlador**, nunca definir lógica en `web.php` o `api.php`.  
+- ✅ Usar `Route::resource` o `Route::controller` cuando sea posible para mantener consistencia.  
+- ✅ Usar nombres de rutas (`->name('users.index')`) para evitar *hardcodear* URLs en las vistas.  
+- ✅ Mantener separadas las rutas de `web.php` y `api.php` de acuerdo al propósito.  
+- ✅ Seguir convenciones RESTful en la definición de rutas.  
+
+---
+
+## 📌 Reglas Generales
+- ✅ Usar **migraciones** para cualquier cambio en la base de datos.  
+- ✅ Seguir el estándar PSR-12 en el código.  
+- ✅ Usar **Laravel Pint** para formatear el código antes de hacer *commit*.  
+- ✅ Todo código debe ser revisado mediante *pull requests* antes de fusionarse con `main`.  
+- ✅ Usar inglés en nombres de clases, métodos, variables y migraciones.  
+
+---
+
+📢 **Nota importante:**  
+Estas reglas son obligatorias para garantizar la calidad, legibilidad y mantenibilidad del proyecto.
