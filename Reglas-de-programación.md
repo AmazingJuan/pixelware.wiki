@@ -71,16 +71,13 @@ A continuación se definen las convenciones de nombres que deben seguirse en el 
 # 📝 Estándar para Commits
 
 Todos los commits en este proyecto deben ser claros, consistentes y seguir una convención uniforme.  
-Esto facilita la lectura del historial, las revisiones de código y la generación de *changelogs*.  
-
----
+Esto facilita la lectura del historial y las revisiones de código.  
 
 ## 📌 Convención de Mensajes de Commit
 
 Se utilizará el formato:
 
 <tipo>(<área>): <descripción corta>
-
 
 - **tipo** → acción que representa el commit.  
 - **área** → módulo, carpeta o componente afectado (opcional, pero recomendado).  
