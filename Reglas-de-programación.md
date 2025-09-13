@@ -6,18 +6,21 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 ## 📌 Reglas para Controladores
 - ❌ Nunca usar `echo` dentro de un controlador.  
 - ✅ Todo retorno debe ser mediante `return response(...)` o `return view(...)`.  
-- ✅ Mantener los controladores delgados (*fat models, skinny controllers*).  
-- ✅ Validar siempre las solicitudes con *FormRequest* o `validate()`.  
-- ✅ Usar nombres significativos y en inglés (ejemplo: `UserController`, `OrderController`).  
+- ✅ Mantener los controladores "limpios", sin validaciones o reglas de negocio en lo menos posible.
+- ✅ Usar nombres significativos y en inglés (ejemplo: `UserController`, `OrderController`).
+- ✅ SIEMPRE incluir tipado de retorno y de parámetros.
+- ✅ A la hora de mandar datos a la vista, agruparlos con un viewData.
+- ✅ Siempre usar `use` para las importaciones (en especial las de tipos de retorno y parámetros).
 
 ---
 
 ## 📌 Reglas para Modelos
-- ✅ Cada tabla debe tener un modelo correspondiente.  
+- ✅ Cada tabla debe tener un modelo correspondiente.
 - ✅ Definir siempre las relaciones (`hasOne`, `hasMany`, `belongsTo`, etc.).  
-- ✅ Usar *fillable* o *guarded* para evitar asignación masiva insegura.  
-- ✅ No incluir lógica de negocio en los modelos, solo reglas de datos y relaciones.  
-- ✅ Seguir la convención de nombres en singular (ejemplo: `User`, `Product`).  
+- ✅ Usar *fillable* para evitar asignación masiva insegura.  
+- ✅ No incluir lógica de negocio en los modelos, solo reglas de datos, validaciones y relaciones.  
+- ✅ Seguir la convención de nombres en singular (ejemplo: `User`, `Product`).
+- ✅ Aquí incluir las validaciones de los datos con `validate()`.  
 
 ---
 
@@ -25,26 +28,25 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 - ✅ Todas las vistas deben estar en formato **Blade** (`.blade.php`).  
 - ✅ Cada vista debe extender del layout `layouts.app`.  
 - ❌ Nunca abrir y cerrar PHP (`<?php ?>`) dentro de las vistas, usar sintaxis Blade (`{{ }}`, `@foreach`, etc.).  
-- ✅ Evitar lógica compleja en las vistas; esta debe estar en el controlador o en componentes.  
-- ✅ Los archivos de vistas deben estar organizados en carpetas según su módulo (ejemplo: `users/index.blade.php`).  
+- ✅ Evitar lógica compleja en las vistas; esta debe estar en otro archivo.  
+- ✅ Los archivos de vistas deben estar organizados en carpetas según su módulo (ejemplo: `user/index.blade.php`).  
+- ❌ No tener textos quemados en las vistas, hacer uso de **lang**.  
 
 ---
 
 ## 📌 Reglas para Rutas
 - ✅ Toda ruta debe estar asociada a un **controlador**, nunca definir lógica en `web.php` o `api.php`.  
-- ✅ Usar `Route::resource` o `Route::controller` cuando sea posible para mantener consistencia.  
+- ✅ Usar el routeo por String para mantener consistencia, un ejemplo: `Route::get('/', 'App\Http\Controllers\HomeController@index')->name('home.index');`
 - ✅ Usar nombres de rutas (`->name('users.index')`) para evitar *hardcodear* URLs en las vistas.  
-- ✅ Mantener separadas las rutas de `web.php` y `api.php` de acuerdo al propósito.  
-- ✅ Seguir convenciones RESTful en la definición de rutas.  
+- ✅ Mantener separadas las rutas de `web.php` y `api.php` de acuerdo al propósito.
 
 ---
 
 ## 📌 Reglas Generales
-- ✅ Usar **migraciones** para cualquier cambio en la base de datos.  
-- ✅ Seguir el estándar PSR-12 en el código.  
+- ✅ Usar **migraciones** para cualquier cambio en la base de datos.
 - ✅ Usar **Laravel Pint** para formatear el código antes de hacer *commit*.  
 - ✅ Todo código debe ser revisado mediante *pull requests* antes de fusionarse con `main`.  
-- ✅ Usar inglés en nombres de clases, métodos, variables y migraciones.  
+- ✅ Usar inglés en nombres de clases, métodos, variables y migraciones.
 
 ---
 
@@ -67,7 +69,7 @@ A continuación se definen las convenciones de nombres que deben seguirse en el 
 ---
 
 📌 **Notas adicionales:**
-- Siempre usar **inglés** para nombres de clases, métodos, variables y vistas.  
+- Siempre usar **inglés** para nombres de clases, métodos, variables y vistas.
 - Los nombres deben ser **descriptivos y claros**, evitando abreviaturas innecesarias.  
 - Seguir estas convenciones facilita la colaboración y la mantenibilidad del código.
 
