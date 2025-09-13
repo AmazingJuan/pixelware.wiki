@@ -8,6 +8,6 @@ Este proyecto es fundado y mantenido por:
 
 | 🧑‍💻 Integrante        | 🎯 Rol                     | 📝 Notas                  |
 |------------------------|---------------------------|---------------------------|
-| Santiago Manco Maya            | Arquitecto         | Estudiante Ing. de Sistemas 6to semestre - Actual Monitor del curso Ingeniería de Software y anterior monitor de **Fundamentos de Programación**, **EDA1** y **EDA2** |
+| Santiago Manco Maya            | Arquitecto         | Estudiante Ing. de Sistemas 6to semestre - Actual Monitor del curso **Ingeniería de Software** y anterior monitor de **Fundamentos de Programación**, **EDA1** y **EDA2** |
 | Juan José Gómez Velez            | Desarrollador        | Estudiante Ing. de Sistemas 6to semestre     |
 | Juan Pablo Avendaño         | Desarrollador               | Estudiante Ing. de Sistemas 5to semestre  |
