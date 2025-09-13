@@ -68,10 +68,7 @@ A continuación se definen las convenciones de nombres que deben seguirse en el 
 
 ---
 
-📌 **Notas adicionales:**
+📢 **Notas adicionales:**
 - Siempre usar **inglés** para nombres de clases, métodos, variables y vistas.
 - Los nombres deben ser **descriptivos y claros**, evitando abreviaturas innecesarias.  
 - Seguir estas convenciones facilita la colaboración y la mantenibilidad del código.
-
-📢 **Nota importante:**  
-Estas reglas son obligatorias para garantizar la calidad, legibilidad y mantenibilidad del proyecto.
