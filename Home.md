@@ -4,7 +4,7 @@ Esta wiki almacenará la documentación necesaria para el proyecto. El código a
 
 Este proyecto es fundado y mantenido por:
 
-# 👥 Equipo de Desarrollo
+### 👥 Equipo de Desarrollo
 
 | 🧑‍💻 Integrante        | 🎯 Rol                     | 📝 Notas                  |
 |------------------------|---------------------------|---------------------------|
