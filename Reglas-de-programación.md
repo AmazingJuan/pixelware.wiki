@@ -83,8 +83,6 @@ Se utilizará el formato:
 - **área** → módulo, carpeta o componente afectado (opcional, pero recomendado).  
 - **descripción corta** → en presente, concisa y en minúsculas.  
 
----
-
 ## 📌 Tipos Permitidos
 
 | Tipo        | Uso                                                                 | Ejemplo                                                  |
