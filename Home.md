@@ -8,6 +8,6 @@ Este proyecto es fundado y mantenido por:
 
 | 🧑‍💻 Integrante        | 🎯 Rol                     | 📝 Notas                  |
 |------------------------|---------------------------|---------------------------|
-| [Santiago Manco Maya](https://github.com/Manco312)            | Arquitecto         | Estudiante Ing. de Sistemas 6to semestre - Actual Monitor del curso **Ingeniería de Software** y anterior monitor de **Fundamentos de Programación**, **EDA1** y **EDA2** - Apasionado por el desarrollo, la ingeniería de software, la IA y las matemáticas |
+| [Santiago Manco Maya](https://github.com/Manco312)            | Arquitecto         | Estudiante Ing. de Sistemas 6to semestre |
 | [Juan José Gómez Velez](https://github.com/jjgomezv2)            | Desarrollador        | Estudiante Ing. de Sistemas 6to semestre     |
 | [Juan Pablo Avendaño](https://github.com/AmazingJuan)         | Desarrollador               | Estudiante Ing. de Sistemas 5to semestre  |
