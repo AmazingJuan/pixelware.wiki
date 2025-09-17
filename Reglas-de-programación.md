@@ -5,21 +5,22 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 
 ## 📌 Reglas para Controladores
 - ❌ Nunca usar `echo` dentro de un controlador.
-- ✅ Mantener los controladores "limpios", sin validaciones o reglas de negocio en lo menos posible.
+- ✅ Mantener los controladores "limpios", sin reglas de negocio en lo menos posible.
 - ✅ Usar nombres significativos y en inglés (ejemplo: `UserController`, `OrderController`).
 - ✅ SIEMPRE incluir tipado de retorno y de parámetros.
 - ✅ A la hora de mandar datos a la vista, agruparlos con un viewData.
 - ✅ Siempre usar `use` para las importaciones (en especial las de tipos de retorno y parámetros).
+- ❌ NO incluir validaciones aquí, sino en un FormRequest de Laravel. 
 
 ---
 
 ## 📌 Reglas para Modelos
 - ✅ Cada tabla debe tener un modelo correspondiente.
+- ✅ Cada modelo debe incluir un comentario donde se indiquen las columnas y su tipado.
 - ✅ Definir siempre las relaciones (`hasOne`, `hasMany`, `belongsTo`, etc.).  
 - ✅ Usar *fillable* para evitar asignación masiva insegura.  
-- ✅ No incluir lógica de negocio en los modelos, solo reglas de datos, validaciones y relaciones.  
-- ✅ Seguir la convención de nombres en singular (ejemplo: `User`, `Product`).
-- ✅ Aquí incluir las validaciones de los datos con `validate()`.  
+- ✅ No incluir lógica de negocio en los modelos, solo reglas de datos y relaciones.  
+- ✅ Seguir la convención de nombres en singular (ejemplo: `User`, `Product`). 
 
 ---
 
