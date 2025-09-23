@@ -17,7 +17,7 @@ El beneficio principal de la propuesta radica en brindar a los usuarios una expe
 
 ## Diagrama de clases
 
-<img width="1001" height="656" alt="image" src="https://github.com/user-attachments/assets/eaa501b5-3f9d-4fc8-b0b5-213860634661" />
+<img width="1001" height="656" alt="image" src="https://github.com/user-attachments/assets/753f2fca-5514-417f-a3cb-502ff094fa1d" />
 
 En la implementación, el modelo User corresponde al que provee Laravel por defecto, pero ligeramente modificado para incluir los campos y metodos necesarios.
 
