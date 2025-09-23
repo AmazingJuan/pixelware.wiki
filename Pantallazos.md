@@ -18,9 +18,9 @@
 
 ## Cart and checkout:
 
-<img width="900" height="923" alt="image" src="https://github.com/user-attachments/assets/4d04bafc-a625-4419-bb9a-db698d0ce615" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/4d04bafc-a625-4419-bb9a-db698d0ce615" />
 
-<img width="900" height="926" alt="image" src="https://github.com/user-attachments/assets/4f61111e-7494-4d71-bfd4-0471b9a32991" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/4f61111e-7494-4d71-bfd4-0471b9a32991" />
 
 
 
