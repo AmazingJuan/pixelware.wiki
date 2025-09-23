@@ -24,3 +24,4 @@ En la implementación, el modelo User corresponde al que provee Laravel por defe
 ## Diagrama de arquitectura
 
 <img width="989" height="764" alt="image" src="https://github.com/user-attachments/assets/c17d7b97-5203-40d4-8dd9-4934613add67" />
+En la implementación, el modelo User corresponde al que provee Laravel por defecto, pero ligeramente modificado para incluir los campos y metodos necesarios.
