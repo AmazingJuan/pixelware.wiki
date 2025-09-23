@@ -19,6 +19,8 @@ El beneficio principal de la propuesta radica en brindar a los usuarios una expe
 
 <img width="1001" height="656" alt="image" src="https://github.com/user-attachments/assets/eaa501b5-3f9d-4fc8-b0b5-213860634661" />
 
+En la implementación, el modelo User corresponde al que provee Laravel por defecto, pero ligeramente modificado para incluir los campos y metodos necesarios.
+
 ## Diagrama de arquitectura
 
 <img width="917" height="717" alt="image" src="https://github.com/user-attachments/assets/1c37835e-23aa-4cbd-ae45-c7484c27d000" />
