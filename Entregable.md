@@ -17,7 +17,7 @@ El beneficio principal de la propuesta radica en brindar a los usuarios una expe
 
 ## Diagrama de clases
 
-<img width="1001" height="656" alt="image" src="https://github.com/user-attachments/assets/b47ada68-7ef8-4756-89a7-e07bd2e704b2" />
+<img width="1001" height="656" alt="image" src="https://github.com/user-attachments/assets/eaa501b5-3f9d-4fc8-b0b5-213860634661" />
 
 ## Diagrama de arquitectura
 
