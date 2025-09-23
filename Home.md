@@ -1,6 +1,6 @@
 ¡Te damos la bienvenida a la Wiki de Pixelware!
 
-Esta wiki almacenará la documentación necesaria para el proyecto. El código actualmente se está manejando en inglés, pero esta wiki se manejará en español para la facilidad del equipo.
+Esta wiki almacenará la documentación necesaria para el proyecto. El código actualmente se está manejando en inglés, pero esta wiki y el README.md se manejarán en español para la facilidad del equipo.
 
 Este proyecto es fundado y mantenido por:
 
