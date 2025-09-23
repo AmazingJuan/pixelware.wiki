@@ -18,10 +18,18 @@ Esta funcionalidad se encuentra implementada en:
 * El archivo: app\Http\Controllers\User\OrderController.php en la función downloadPdf
 * Utiliza el archivo resources\views\user\orders\pdf.blade.php para dar formato al PDF
 
-## Top 3 productos
+## Top 3 productos por rating
 
-La aplicación cuenta con una página donde el usuario podrá ver los 3 productos con mayor puntuación promedio en toda la tienda.
+La aplicación cuenta con una página donde el usuario podrá ver los tres productos con mayor puntuación promedio en toda la tienda.
 
 Esta funcionalidad se encuentra implementada en:
 
 * El archivo app\Repositories\ProductRepository.php en la función topThree
+
+## Top 3 productos por ventas
+
+La aplicación permite al usuario ver los tres productos con la mayor cantidad de ventas en toda la tienda.
+
+Esta funcionalidad se encuentra implementada en:
+
+
