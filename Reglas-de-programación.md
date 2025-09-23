@@ -5,7 +5,7 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 
 ## 📌 Reglas para Controladores
 - ❌ Nunca usar `echo` dentro de un controlador.
-- ✅ Mantener los controladores "limpios", sin reglas de negocio en lo menos posible.
+- ✅ Mantener los controladores "limpios", sin reglas de negocio en lo menos posible (lleve la lógica de negocio a servicios).
 - ✅ Usar nombres significativos y en inglés (ejemplo: `UserController`, `OrderController`).
 - ✅ SIEMPRE incluir tipado de retorno y de parámetros.
 - ✅ A la hora de mandar datos a la vista, agruparlos con un viewData.
@@ -68,12 +68,12 @@ A continuación se definen las convenciones de nombres que deben seguirse en el 
 
 ---
 
-# 📝 Estándar para Commits
+# 📝 Estándar para Commits (Pull-Request)
 
 Todos los commits en este proyecto deben ser claros, consistentes y seguir una convención uniforme. Además, deben de estar en **INGLÉS**.  
 Esto facilita la lectura del historial y las revisiones de código.  
 
-## 📌 Convención de Mensajes de Commit
+## 📌 Convención de Mensajes de Commit (Pull-Request)
 
 Se utilizará el formato:
 
