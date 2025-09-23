@@ -24,7 +24,8 @@ La aplicación cuenta con una página donde el usuario podrá ver los tres produ
 
 Esta funcionalidad se encuentra implementada en:
 
-* El archivo app\Repositories\ProductRepository.php en la función topThree
+* El archivo app\Repositories\ProductRepository.php en la función topThreeRating
+* El archivo app\Http\Controllers\User\ProductController.php en la función rankingRating
 
 ## Top 3 productos por ventas
 
@@ -32,4 +33,6 @@ La aplicación permite al usuario ver los tres productos con la mayor cantidad d
 
 Esta funcionalidad se encuentra implementada en:
 
+* El archivo app\Repositories\ProductRepository.php topThreeSales
+* El archivo app\Http\Controllers\User\ProductController.php en la función rankingSales
 
