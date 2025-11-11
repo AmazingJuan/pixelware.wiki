@@ -4,13 +4,12 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 ---
 
 ## 📌 Reglas para Controladores
-- ❌ Nunca usar `echo` dentro de un controlador.
 - ✅ Mantener los controladores "limpios", sin reglas de negocio en lo menos posible (lleve la lógica de negocio a servicios).
-- ✅ Usar nombres significativos y en inglés (ejemplo: `UserController`, `OrderController`).
+- ✅ Usar nombres que indiquen el módulo al que pertenece cada controller y en inglés (ejemplo: `UserController`, `OrderController`).
 - ✅ SIEMPRE incluir tipado de retorno y de parámetros.
 - ✅ A la hora de mandar datos a la vista, agruparlos con un viewData.
-- ✅ Siempre usar `use` para las importaciones (en especial las de tipos de retorno y parámetros).
-- ❌ NO incluir validaciones aquí, sino en un FormRequest de Laravel. 
+- ✅ Siempre usar `use` para las importaciones (en especial las de tipos de retorno y parámetros) y ubicarlas al inicio del archivo.
+- ❌ NO incluir validaciones en controladores, sino en un FormRequest de Laravel. 
 
 ---
 
@@ -28,7 +27,6 @@ Si alguien realiza un *push* que no siga estas reglas, deberá ser remitido a es
 - ✅ Todas las vistas deben estar en formato **Blade** (`.blade.php`).  
 - ✅ Cada vista debe extender del layout `layouts.app`.  
 - ❌ Nunca abrir y cerrar PHP (`<?php ?>`) dentro de las vistas, usar sintaxis Blade (`{{ }}`, `@foreach`, etc.).  
-- ✅ Evitar lógica compleja en las vistas; esta debe estar en otro archivo.  
 - ✅ Los archivos de vistas deben estar organizados en carpetas según su módulo (ejemplo: `user/index.blade.php`).  
 - ❌ No tener textos quemados en las vistas, hacer uso de **lang**.  
 
