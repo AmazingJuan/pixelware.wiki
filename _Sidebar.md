@@ -5,4 +5,5 @@
 - 📐 [Reglas de programación](https://github.com/AmazingJuan/pixelware/wiki/Reglas-de-programación)
 - ✨ [Funcionalidades interesantes](https://github.com/AmazingJuan/pixelware/wiki/Funcionalidades-interesantes)
 - 🖼️ [Pantallazos](https://github.com/AmazingJuan/pixelware/wiki/Pantallazos)
-- 🖼️ [Diagrama Arquitectura Actualizado - Entrega 2](https://github.com/AmazingJuan/pixelware/wiki/Diagrama-de-arquitectura-actualizado)
+- 🖼️ [Diagrama de Arquitectura Actualizado - Entrega 2](https://github.com/AmazingJuan/pixelware/wiki/Diagrama-de-arquitectura-actualizado)
+- 🖼️ [Diagrama de Clases Actualizado - Entrega 2](https://github.com/AmazingJuan/pixelware/wiki/Diagrama-de-Clases-Actualizado-‐-Entrega-2)
